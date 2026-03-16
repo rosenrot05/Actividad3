@@ -44,5 +44,6 @@ public class Vista {
         System.out.println("---------------------------");
         System.out.println("Resultado: " + categoria);
         System.out.println("---------------------------");
+        System.out.println("modificacion para el repositorio");
     }
 }
